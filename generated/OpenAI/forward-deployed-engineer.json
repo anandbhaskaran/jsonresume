@@ -6,7 +6,7 @@
     "email": "anandbaskaran3193@gmail.com",
     "phone": "+41763043193",
     "url": "https://anand-creations.com",
-    "summary": "Forward deployed engineer who ships production code, not just plans. I lead technical delivery of AI agent systems at LumApps end to end: discovery, architecture, full-stack build (Python, TypeScript, LangGraph, Google ADK), and production rollout, with eval pipelines that turn field signal into product decisions. I run Anand Creations on the side, my own forward deployed practice, and have taken three products from prototype to production myself in ambiguous, fast-moving environments where I own the trade-off calls. 13+ years writing and shipping production software for millions of users, staying in the code and on-call for what I build.",
+    "summary": "Forward deployed engineer who ships production code, not just plans. I lead technical delivery of AI agent systems at LumApps end to end: discovery, scoping, architecture, full-stack build (Python, TypeScript, LangGraph, Google ADK), and production rollout, with eval pipelines that turn field signal into product and model feedback. I run Anand Creations on the side, my own forward deployed practice, and have taken three products from prototype to production in ambiguous, fast-moving settings where I own the scope, speed and quality trade-offs. 13+ years shipping software for millions of users, staying in the code and on-call for what I build.",
     "metrics": [
       {
         "value": "$1.5M+",
@@ -51,14 +51,14 @@
   "work": [
     {
       "name": "LumApps",
-      "position": "Lead Software Engineer",
+      "position": "Lead AI Engineer",
       "url": "https://www.lumapps.com/",
+      "demoUrl": "https://drive.google.com/file/d/1MUokeVsz9u9cIn-WN4aWgsEHaelcEBsQ/view?usp=sharing",
       "startDate": "2026-03",
-      "summary": "Owns AI transformation end-to-end, from production AI agent architecture to company-wide governance and sales enablement strategy. Reports directly to C-level on outcomes.",
       "highlights": [
-        "Built and deployed production multi-agent workflows on Python, LangGraph and Google ADK over GCP Vertex AI, using ReAct, self-reflection and hierarchical delegation, with tools exposed over MCP servers and agent state streamed to the UI over AG-UI. 2x open rates, 2x approved opportunities, $1M forecast in quarterly revenue.",
-        "Led technical discovery through production: agent architecture, eval pipelines, agent tracing (LangSmith), tool-selection tuning, and cost-per-request instrumentation, with on-call for global production systems, turning field signal into product decisions.",
-        "Designed AI Brain, a temporal knowledge graph on Graphiti and Neo4j that unifies 5+ silos (Salesforce, HubSpot, Pendo, conversation transcripts, product usage) into one time-aware memory every agent reads and writes, grounding RAG retrieval to cut hallucinations."
+        "Built and deployed production multi-agent workflows on Python, LangGraph and Google ADK over GCP Vertex AI (ReAct, self-reflection, hierarchical delegation), tools over MCP servers, agent state streamed to the UI over AG-UI. 2x open rates, 2x approved opportunities, 2 to 3 hours saved per rep per day, $1M forecast quarterly revenue.",
+        "Own delivery from discovery to stable production: scoping with Sales and RevOps stakeholders, agent architecture, eval pipelines, LangSmith tracing, tool-selection tuning, cost-per-request instrumentation, on-call. Report to C-level on outcomes, not progress.",
+        "Designed AI Brain, a temporal knowledge graph on Graphiti and Neo4j unifying 5+ silos (Salesforce, HubSpot, Pendo, transcripts, product usage) into one time-aware memory every agent reads and writes, grounding RAG retrieval to cut hallucinations."
       ],
       "keywords": [
         "Python",
@@ -88,12 +88,11 @@
       "url": "https://www.beekeeper.io/",
       "startDate": "2020-03",
       "endDate": "2026-02",
-      "summary": "Technical lead who operates like a founding engineer: owns the problem, writes the code, ships to prod, and stays accountable to the metric. Built AI-powered products used by millions.",
       "highlights": [
-        "Replaced $337K in annual vendor translation costs with an LLM pipeline built in 6 weeks (prototype to production). 12K+ assets translated, product team now iterates without external gatekeepers.",
-        "Architected Employee Referral System end-to-end, owning discovery through production and GTM with Sales. Became the platform's top revenue channel ($1.5M+ generated, $500K ARR). Designed for 99.99% SLA.",
-        "Built GenAI demo system for sales that auto-generates personalized content from Salesforce data so every pitch feels custom-built for that customer. Improved demo speed and close rates.",
-        "Designed a distributed templating engine and reusable module framework that cut customer setup time 90% and now powers 15% of all assets on the platform (10M+ users): a building block others build on, not a one-off."
+        "Replaced $337K in annual vendor translation costs with an LLM pipeline built in 6 weeks, prototype to production. 12K+ assets translated, product team iterates without external gatekeepers.",
+        "Architected Employee Referral System end-to-end, discovery through production and GTM with Sales. Became the platform top revenue channel ($1.5M+ generated, $500K ARR). Designed for 99.99% SLA.",
+        "Designed a distributed templating engine that cut customer setup time 90% and powers 15% of all assets on the platform (10M+ users): a building block other teams ship on, not a one-off.",
+        "Built GenAI demo system for sales that auto-generates personalized content from Salesforce data so every pitch feels custom-built. Improved demo speed and close rates."
       ],
       "keywords": [
         "Java",
@@ -116,7 +115,6 @@
         "Datadog",
         "Logz.io",
         "On-Call",
-        "Jenkins",
         "GitHub Actions"
       ]
     },
@@ -125,7 +123,6 @@
       "position": "Startup Mentor & Technology Evaluation Panelist",
       "startDate": "2024-06",
       "url": "https://www.tenity.com/",
-      "summary": "Technology panelist and mentor for seed-to-VC stage startups. Evaluates technical architecture and advises on AI adoption, engineering culture, and building systems that scale.",
       "highlights": [
         "Evaluated 20+ startups on technical architecture, scalability, and AI readiness to inform seed-to-VC investment decisions.",
         "Mentored Opt Alpha on scaling high-frequency algorithmic trading systems in production."
@@ -144,10 +141,9 @@
       "url": "https://lis.epfl.ch/",
       "startDate": "2018-08",
       "endDate": "2020-03",
-      "summary": "Founding engineer for an autonomous drone delivery system. Built everything from scratch: architecture, infrastructure, APIs, and the algorithms that made 500+ real-world deliveries possible.",
       "highlights": [
-        "Shipped end-to-end autonomous drone delivery platform (Vue/Java/PostgreSQL). 500+ successful deliveries, every flight a live production test for autonomous systems.",
-        "Engineered real-time flight control APIs and logistics optimization algorithms. 40% faster deliveries, 99.5% safety record, zero incidents: calm judgment when the stakes are physical."
+        "Shipped end-to-end autonomous drone delivery platform (Vue/Java/PostgreSQL). 500+ real-world deliveries, every flight a live production test for autonomous systems.",
+        "Engineered real-time flight control APIs and logistics optimization. 40% faster deliveries, 99.5% safety record, zero incidents: calm judgment when the stakes are physical."
       ],
       "keywords": [
         "Vue",
@@ -159,7 +155,6 @@
         "AWS",
         "Docker",
         "Terraform",
-        "Infrastructure as Code",
         "CI/CD"
       ]
     }
@@ -238,49 +233,6 @@
       "issuer": "MongoDB University"
     }
   ],
-  "publications": [
-    {
-      "name": "I Built an AI Outbound Agent. Here’s What Actually Worked.",
-      "publisher": "TowardsAI",
-      "url": "https://pub.towardsai.net/i-built-an-ai-outbound-agent-heres-what-actually-worked-d8ba6ff378ed",
-      "releaseDate": "2025-05-01",
-      "summary": "In-depth case study of building and deploying a production AI outbound sales agent, detailing the architecture, implementation, and real-world outcomes that led to 2x open rates and 2x approved opportunities."
-    },
-    {
-      "name": "Drafted, not sent: how I built the second half of an AI outbound agent.",
-      "publisher": "The Compounding Curiosity (Substack)",
-      "url": "https://thecompoundingcuriosity.substack.com/p/drafted-not-sent-how-i-built-the",
-      "releaseDate": "2025-05-29",
-      "summary": "How verification loops, human-in-the-loop checkpoints, and draft-before-send patterns keep an autonomous agent from shipping wrong actions to real customers."
-    },
-    {
-      "name": "Your AI Needs a Brain, Not a Better Model",
-      "publisher": "Anand Creations (Blog)",
-      "url": "https://anand-creations.com/blog/your-ai-needs-a-brain",
-      "releaseDate": "2026-06-26",
-      "summary": "A map of the 12 memory and RAG tools building the AI brain layer: why temporal knowledge graphs beat vector-only RAG, and how to pick the right memory and retrieval stack for agents in production."
-    },
-    {
-      "name": "Agentic AI: Simple ReAct Agent",
-      "publisher": "The Compounding Curiosity (Substack)",
-      "url": "https://thecompoundingcuriosity.substack.com/p/agentic-ai-part-1-simple-react-agent",
-      "releaseDate": "2025-04-11",
-      "summary": "Technical tutorial series introducing practical implementation of ReAct (Reasoning + Acting) agents, demonstrating how to build autonomous AI systems that combine reasoning capabilities with actionable decision-making for real-world applications."
-    },
-    {
-      "name": "From Idea to Product",
-      "publisher": "Dev Innovation Summit 2022, USA (Talk)",
-      "url": "https://pitch.com/public/51725ebc-00b0-437e-b0b9-3ee0e884b7df",
-      "releaseDate": "2022-01-01",
-      "summary": "Comprehensive methodology presentation on accelerating product development cycles through lean validation, rapid prototyping, and data-driven decision making in startup environments."
-    },
-    {
-      "name": "From Infinite Possibilities to Finite Results",
-      "publisher": "AI for the rest of Us, UK (Talk)",
-      "url": "https://pitch.com/v/ai-for-the-rest-of-us-p2tejg",
-      "summary": "Strategic framework presentation on transforming unlimited AI potential into measurable business outcomes through systematic implementation and practical constraint design."
-    }
-  ],
   "interests": [
     {
       "name": "AI & Creativity"
@@ -315,31 +267,75 @@
       "awarder": "KTH Royal Institute of Technology"
     }
   ],
+  "publications": [
+    {
+      "name": "Forward Deployed Engineer Is the Title. Outcome Engineer Is the Job.",
+      "publisher": "Anand Creations (Blog)",
+      "url": "https://anand-creations.com/blog/forward-deployed-engineer",
+      "releaseDate": "2026-09-28",
+      "summary": "Why the FDE title went from niche to the hottest role in AI, what every posting actually asks for, and why owning the customer outcome (not the title) is the part that never goes stale."
+    },
+    {
+      "name": "I Built an AI Outbound Agent. Here’s What Actually Worked.",
+      "publisher": "TowardsAI",
+      "url": "https://pub.towardsai.net/i-built-an-ai-outbound-agent-heres-what-actually-worked-d8ba6ff378ed",
+      "releaseDate": "2025-05-01",
+      "summary": "In-depth case study of building and deploying a production AI outbound sales agent, detailing the architecture, implementation, and real-world outcomes that led to 2x open rates and 2x approved opportunities."
+    },
+    {
+      "name": "Drafted, not sent: how I built the second half of an AI outbound agent.",
+      "publisher": "The Compounding Curiosity (Substack)",
+      "url": "https://thecompoundingcuriosity.substack.com/p/drafted-not-sent-how-i-built-the",
+      "releaseDate": "2025-05-29",
+      "summary": "How verification loops, human-in-the-loop checkpoints, and draft-before-send patterns keep an autonomous agent from shipping wrong actions to real customers."
+    },
+    {
+      "name": "Your AI Needs a Brain, Not a Better Model",
+      "publisher": "Anand Creations (Blog)",
+      "url": "https://anand-creations.com/blog/your-ai-needs-a-brain",
+      "releaseDate": "2026-06-26",
+      "summary": "A map of the 12 memory and RAG tools building the AI brain layer: why temporal knowledge graphs beat vector-only RAG, and how to pick the right memory and retrieval stack for agents in production."
+    },
+    {
+      "name": "Agentic AI: Simple ReAct Agent",
+      "publisher": "The Compounding Curiosity (Substack)",
+      "url": "https://thecompoundingcuriosity.substack.com/p/agentic-ai-part-1-simple-react-agent",
+      "releaseDate": "2025-04-11",
+      "summary": "Technical tutorial series introducing practical implementation of ReAct (Reasoning + Acting) agents, demonstrating how to build autonomous AI systems that combine reasoning capabilities with actionable decision-making for real-world applications."
+    },
+    {
+      "name": "From Infinite Possibilities to Finite Results",
+      "publisher": "AI for the rest of Us, UK (Talk)",
+      "url": "https://pitch.com/v/ai-for-the-rest-of-us-p2tejg",
+      "summary": "Strategic framework presentation on transforming unlimited AI potential into measurable business outcomes through systematic implementation and practical constraint design."
+    },
+    {
+      "name": "From Idea to Product",
+      "publisher": "Dev Innovation Summit 2022, USA (Talk)",
+      "url": "https://pitch.com/public/51725ebc-00b0-437e-b0b9-3ee0e884b7df",
+      "releaseDate": "2022-01-01",
+      "summary": "Comprehensive methodology presentation on accelerating product development cycles through lean validation, rapid prototyping, and data-driven decision making in startup environments."
+    }
+  ],
   "projects": [
     {
       "name": "Anand Creations - Forward Deployed Engineering Practice",
       "position": "Founder & Principal Forward Deployed Engineer",
-      "description": "Independent forward deployed engineering practice, currently the home for the AI products I design, build, and run on my own (SwissNRI, Proplab, PulseView). Open to forward-deployed client engagements: embedding with a team, running technical discovery, and shipping production agentic AI end to end.",
-      "highlights": [
-        "Take my own products from zero to production end to end: multi-agent systems, RAG grounding, eval pipelines, and observability, the same playbook I bring to any engagement."
-      ],
+      "description": "Independent forward deployed engineering practice and the home for the AI products I design, build, and run myself (SwissNRI, Proplab). Open to client engagements: embed with a team, run technical discovery, ship production agentic AI end to end with multi-agent systems, RAG grounding, eval pipelines and observability.",
       "url": "https://anand-creations.com",
       "startDate": "2024-06-01"
     },
     {
       "name": "SwissNRI - AI Cross-border Fintech",
       "position": "Co-Founder & Technical Lead",
-      "description": "AI-native cross-border tax and compliance platform for Swiss-Indian families, replacing spreadsheets and expensive advisors. RAG-grounded assistant answers DTAA, FEMA and Swiss tax questions in plain language with citations back to the regulation; compliance-first agentic design flags risk before users file, with regulatory guardrails built before features. Zero-to-MVP in 3 months, 40% uplift in satisfaction.",
+      "description": "AI-native cross-border tax and compliance platform for Swiss-Indian families. RAG-grounded assistant answers DTAA, FEMA and Swiss tax questions with citations back to the regulation; agentic risk flags before users file, with regulatory guardrails built before features. Zero-to-MVP in 3 months, 40% uplift in satisfaction.",
       "url": "https://www.swissnri.com",
       "startDate": "2024-01-01"
     },
     {
       "name": "Proplab - AI for Real Estate",
       "position": "Founder & AI Product Builder",
-      "description": "Property inspections run on paper, clipboards, and WhatsApp photos. Built an AI-native MVP: vision models turn inspection photos into structured records; LLM agents turn those records into marketing-ready listings.",
-      "highlights": [
-        "Vision pipeline extracts structured signals (room type, condition, defects) from inspection photos; LLM agents turn those records into multilingual, marketing-ready listings end to end, zero copy-paste from photo to published listing."
-      ],
+      "description": "Property inspections run on paper and WhatsApp photos. Built an AI-native MVP: a vision pipeline extracts structured signals (room type, condition, defects) from inspection photos; LLM agents turn those records into multilingual, marketing-ready listings, zero copy-paste from photo to published listing.",
       "url": "https://proplab.io",
       "startDate": "2025-09-01"
     }
@@ -348,14 +344,14 @@
     "company": "OpenAI",
     "jobTitle": "Forward Deployed Engineer",
     "jobUrl": "",
-    "jobDescription": "Forward Deployed Engineering, Zurich, Switzerland (hybrid, 3 days/week in office, up to 50% travel, relocation assistance offered). FDEs lead complex end-to-end deployments of frontier models in production alongside strategic customers: own discovery, technical scoping, system design, build, and production rollout, partnering directly with customer engineering and domain teams. Success measured through production adoption, measurable workflow impact, and eval-driven feedback that changes product and model roadmaps. Responsibilities: own technical delivery across multiple deployments from first prototype to stable production; build full-stack systems that deliver customer value; embed closely with customer teams and guide adoption; scope work, sequence delivery, remove blockers early; make scope/speed/quality trade-offs; contribute directly in the code when progress or clarity depends on it; codify working patterns into tools, playbooks, or building blocks others can use; share field feedback with Research and Product; keep teams moving through clarity and follow-through. Requirements: 5+ years of engineering or technical deployment experience including customer-facing work; scoped and delivered complex systems in fast-moving or ambiguous environments; production-grade code across frontend and backend (Python, JavaScript, or comparable); built or deployed systems powered by LLMs or generative models and understand how model behavior affects product experience; simplify complexity and make fast, sound decisions under pressure; communicate clearly with engineers, product teams, and customer stakeholders; spot risks early and adjust without slowing down; model calm and judgment when the stakes are high.",
-    "notes": "",
-    "createdAt": "2026-08-03"
+    "jobDescription": "About the team\nOpenAI's Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. We operate at the intersection of customer delivery and core platform development.\n\nAbout the role\nForward Deployed Engineers (FDEs) lead complex end-to-end deployments of frontier models in production alongside our most strategic customers. You will own discovery, technical scoping, system design, build, and production rollout, partnering directly with customer engineering and domain teams. You will measure success through production adoption, measurable workflow impact, and eval-driven feedback that changes product and model roadmaps. You'll work closely with our Product, Research, Partnerships, GRC, Security, and GTM teams.\nThis role is based in Zurich. We use a hybrid work model of 3 days in the office per week. We offer relocation assistance. Travel up to 50% is required.\n\nIn this role you will\n- Own technical delivery across multiple deployments from first prototype to stable production\n- Build full-stack systems that deliver customer value and sharpen how we learn\n- Embed closely with customer teams, understand their needs, and guide adoption of what you build\n- Scope work, sequence delivery, and remove blockers early\n- Make trade-offs between scope, speed, and quality; adjust plans to protect delivery\n- Contribute directly in the code when progress or clarity depends on it\n- Codify working patterns into tools, playbooks, or building blocks that others can use\n- Share field feedback that helps Research and Product understand where the models succeed and where they can improve\n- Keep teams moving through clarity and follow-through\n\nYou might thrive in this role if you\n- Bring 5+ years of engineering or technical deployment experience that includes customer-facing work\n- Have scoped and delivered complex systems in fast-moving or ambiguous environments\n- Write and review production-grade code across frontend and backend using Python, JavaScript, or comparable stacks\n- Have built or deployed systems powered by LLMs or generative models and understand how model behaviour affects product experience\n- Simplify complexity and make fast, sound decisions under pressure\n- Communicate clearly with engineers, product teams, and customer stakeholders\n- Spot risks early and adjust without slowing down\n- Model calm and judgment when the stakes are high",
+    "notes": "Regenerated 2026-10-12 with new FDE blog post in publications.",
+    "createdAt": "2026-10-12T09:45:38.096Z"
   },
   "_generatedFile": {
     "company": "OpenAI",
     "baseName": "forward-deployed-engineer",
-    "createdAt": "2026-08-03T15:28:36.685Z",
+    "createdAt": "2026-10-12T09:45:38.220Z",
     "targetPath": "./generated/OpenAI/forward-deployed-engineer.json"
   }
 }

@@ -8,10 +8,22 @@
     "url": "https://anand-creations.com",
     "summary": "Engineer at the intersection of AI applications, product thinking, and production-grade systems. The rare combination behind AI products that actually ship and move metrics. I am Lead AI Engineer at LumApps, building production multi-agent systems on GCP that 2x outbound conversions and forecast $1M in quarterly revenue. On the side I run Anand Creations, a forward deployed engineering practice and the home for AI products I build and ship myself. 13+ years building software for millions: LLM pipelines that eliminated $337K in vendor cost at Beekeeper, autonomous drone deliveries at Dronistics, co-evolution of robot brains and bodies via genetic algorithms at EPFL. Founded three companies on the side. I optimize for outcomes, not artefacts. Every system I build has a metric attached and a customer on the other side.",
     "metrics": [
-      { "value": "$1.5M+", "label": "Revenue Shipped" },
-      { "value": "$337K", "label": "Costs Eliminated" },
-      { "value": "10M+", "label": "Users Served" },
-      { "value": "3", "label": "Companies Founded" }
+      {
+        "value": "$1.5M+",
+        "label": "Revenue Shipped"
+      },
+      {
+        "value": "$337K",
+        "label": "Costs Eliminated"
+      },
+      {
+        "value": "10M+",
+        "label": "Users Served"
+      },
+      {
+        "value": "3",
+        "label": "Companies Founded"
+      }
     ],
     "location": {
       "address": "",
@@ -128,7 +140,13 @@
         "Mentored Opt Alpha on scaling high-frequency algorithmic trading systems in production.",
         "Advised multiple portfolio companies on technical hiring, AI strategy, and building engineering cultures that actually ship."
       ],
-      "keywords": ["AI Strategy", "Startup Evaluation", "Technical Mentoring", "Algorithmic Trading", "Scalability"]
+      "keywords": [
+        "AI Strategy",
+        "Startup Evaluation",
+        "Technical Mentoring",
+        "Algorithmic Trading",
+        "Scalability"
+      ]
     },
     {
       "name": "Dronistics",
@@ -262,6 +280,13 @@
       "url": "https://pub.towardsai.net/i-built-an-ai-outbound-agent-heres-what-actually-worked-d8ba6ff378ed",
       "releaseDate": "2025-05-01",
       "summary": "In-depth case study of building and deploying a production AI outbound sales agent, detailing the architecture, implementation, and real-world outcomes that led to 2x open rates and 2x approved opportunities."
+    },
+    {
+      "name": "Forward Deployed Engineer Is the Title. Outcome Engineer Is the Job.",
+      "publisher": "Anand Creations (Blog)",
+      "url": "https://anand-creations.com/blog/forward-deployed-engineer",
+      "releaseDate": "2026-09-28",
+      "summary": "Why the FDE title went from niche to the hottest role in AI, what every posting actually asks for, and why owning the customer outcome (not the title) is the part that never goes stale."
     },
     {
       "name": "Your AI Needs a Brain, Not a Better Model",

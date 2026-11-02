@@ -233,6 +233,7 @@ Real-time stock market analysis platform that uses AI agents to **generate AND j
 
 ## Publications & Talks
 - [I Built an AI Outbound Agent. Here’s What Actually Worked.](https://pub.towardsai.net/i-built-an-ai-outbound-agent-heres-what-actually-worked-d8ba6ff378ed)
+- [**Forward Deployed Engineer Is the Title. Outcome Engineer Is the Job.**](https://anand-creations.com/blog/forward-deployed-engineer) · *Anand Creations* (2026-09-28)
 - [**Your AI Needs a Brain, Not a Better Model**](https://anand-creations.com/blog/your-ai-needs-a-brain) · *Anand Creations* (2026-06-26)
 - [**EPFL designs robots through artificial evolution**](https://aws.amazon.com/blogs/publicsector/epfl-designs-robots-through-artificial-evolution/) · *AWS Public Sector Blog* (2018-11-21)
 - [**Designing Robots Through Artificial Evolution**](https://aws.amazon.com/blogs/publicsector/designing-robots-through-artificial-evolution/) · *AWS Public Sector Blog*
